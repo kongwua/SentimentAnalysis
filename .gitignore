@@ -1,0 +1,85 @@
+# 环境变量文件（包含敏感信息）
+.env
+.env.local
+.env.*.local
+*.env
+
+# 日志文件
+*.log
+logs/
+service_logs/
+*_logs/
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# pytest缓存
+.pytest_cache/
+.cache/
+
+# 服务PID文件
+.service_pids/
+*.pid
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 导出/备份文件
+*_export_*/
+*.bak
+*.backup
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.temp
+
+# 数据库文件（本地）
+*.db
+*.sqlite
+*.sqlite3
+
+# Claude本地配置（可选保留）
+.claude/
+
+# Node.js (MiroFish frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 其他不需要提交的目录
+BettaFish/
+bettafish_export_*/
+project_analysis_docs/
