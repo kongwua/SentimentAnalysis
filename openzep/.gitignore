@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+dist/
+build/
+*.egg-info/
+/home/N1nE/Progress/202603/mirofish
+mirofish/
+
+# cuatom
+.env.bak
