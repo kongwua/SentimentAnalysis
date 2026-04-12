@@ -79,7 +79,17 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# BettaFish特定排除
+BettaFish/db_data/
+BettaFish/logs/
+BettaFish/__pycache__/
+BettaFish/.pytest_cache/
+BettaFish/final_reports/
+BettaFish/runtime_exports/
+BettaFish/insight_engine_streamlit_reports/
+BettaFish/media_engine_streamlit_reports/
+BettaFish/query_engine_streamlit_reports/
+
 # 其他不需要提交的目录
-BettaFish/
 bettafish_export_*/
 project_analysis_docs/
